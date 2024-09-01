@@ -1,0 +1,1 @@
+# Main Goal - Practice and Participate In Capture The Flag Events.
